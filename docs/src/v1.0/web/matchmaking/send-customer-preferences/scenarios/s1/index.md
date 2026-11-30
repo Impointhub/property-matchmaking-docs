@@ -50,17 +50,6 @@ aside: false
 
 ![alt text](./2.choosen-location.png){.shadow-img}
 
-- `WHEN` user click "Lihat semua"
-
-![alt text](./2.location-see-all.png){.shadow-img}
-
-- `THEN` user redirected to page "Terakhir dipilih"
-- `AND` user see history "3 area" with "1 kota/kab., 1 kecamatan, 1 kelurahan"
-- `WHEN` user click "Kembali ke Pilih Lokasi"
-
-![alt text](./2.location-history.png){.shadow-img}
-
-- `THEN` user redirected to page "Pilih Lokasi" with the selected areas
 - `WHEN` user click button "Continue"
 
 ![alt text](./2.continue.png){.shadow-img}
