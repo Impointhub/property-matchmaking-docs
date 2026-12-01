@@ -14,39 +14,35 @@ aside: false
 
 - `THEN` user redirected to page "Pilih Lokasi"
 - `WHEN` user click input location
-- `THEN` user see filter "Semua", "Kota", "Kecamatan", and "Kelurahan"
-
-![alt text](./2.location-open.png){.shadow-img}
-
-- `WHEN` user click filter "Kota"
-- `AND` user type "Malang" into input location
-- `AND` user check kota "Kota Malang"
-- `THEN` user see "1 area dipilih"
-
-![alt text](./2.location-kota.png){.shadow-img}
-
-- `WHEN` user click filter "Kecamatan"
-- `AND` user type "Rungkut" into input location
-- `AND` user check kecamatan "Rungkut, Kota Surabaya"
-- `THEN` user see "2 area dipilih"
-
-![alt text](./2.location-kecamatan.png){.shadow-img}
-
-- `WHEN` user click filter "Kelurahan"
 - `AND` user type "Soetomo" into input location
-- `AND` user check kelurahan "Dr. Soetomo, Tegalsari, Kota Surabaya"
-- `THEN` user see "3 area dipilih"
+- `THEN` user see location "Dr. Soetomo" with "Tegalsari, Kota Surabaya" and label "Kelurahan"
 
 ![alt text](./2.location-kelurahan.png){.shadow-img}
 
-- `WHEN` user click button "Terapkan"
+- `WHEN` user click location "Dr. Soetomo"
+- `THEN` user see "Dr. Soetomo, Tegalsari, Kota Surabaya" under "Lokasi pilihan Anda"
 
-![alt text](./2.location-apply.png){.shadow-img}
+![alt text](./2.location-kelurahan-selected.png){.shadow-img}
 
-- `THEN` user see choosen badge "Kota Malang"
-- `AND` user see choosen badge "Rungkut, Kota Surabaya"
-- `AND` user see choosen badge "Dr. Soetomo, Tegalsari, Kota Surabaya"
-- `AND` user see the selected areas saved in "Terakhir dipilih"
+- `WHEN` user type "Rungkut" into input location
+- `THEN` user see location "Rungkut" with "Kota Surabaya" and label "Kecamatan"
+
+![alt text](./2.location-kecamatan.png){.shadow-img}
+
+- `WHEN` user click location "Rungkut" with label "Kecamatan"
+- `THEN` user see "Rungkut, Kota Surabaya" under "Lokasi pilihan Anda"
+
+![alt text](./2.location-kecamatan-selected.png){.shadow-img}
+
+- `WHEN` user type "Malang" into input location
+- `THEN` user see location "Kota Malang" with label "Kota"
+
+![alt text](./2.location-kota.png){.shadow-img}
+
+- `WHEN` user click location "Kota Malang"
+- `THEN` user see "Dr. Soetomo, Tegalsari, Kota Surabaya" under "Lokasi pilihan Anda"
+- `AND` user see "Rungkut, Kota Surabaya" under "Lokasi pilihan Anda"
+- `AND` user see "Kota Malang" under "Lokasi pilihan Anda"
 
 ![alt text](./2.choosen-location.png){.shadow-img}
 
