@@ -35,7 +35,7 @@ aside: false
 ![alt text](./2.location-kecamatan-selected.png){.shadow-img}
 
 - `WHEN` user type "Malang" into input location
-- `THEN` user see location "Kota Malang" with label "Kota"
+- `THEN` user see location "Kota Malang" with label "Kota/Kabupaten"
 
 ![alt text](./2.location-kota.png){.shadow-img}
 
